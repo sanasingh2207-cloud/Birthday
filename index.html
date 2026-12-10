@@ -1,429 +1,1137 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Simran ❤️</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
-:root {
-  --pink:#ff78ad;
-  --purple:#a68aff;
-  --dark:#24152e;
+<title>Happy Birthday Simran ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-*{box-sizing:border-box}
+
 body {
-  margin:0;
-  font-family:Poppins,sans-serif;
-  color:white;
-  background:linear-gradient(145deg,#170d2c,#43214d,#7e376b);
-  min-height:100vh;
-  overflow-x:hidden;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(-45deg,
+    #170d2c, #542354, #9a477b, #32204f);
+  background-size: 400% 400%;
+  animation: bg 12s ease infinite;
 }
-body:before {
-  content:"";
-  position:fixed;inset:0;pointer-events:none;
-  background:radial-gradient(circle at 15% 15%,#ff8dbb33,transparent 35%),
-  radial-gradient(circle at 85% 75%,#a68aff33,transparent 40%);
+
+@keyframes bg {
+  0%,100% {background-position:0% 50%}
+  50% {background-position:100% 50%}
 }
-header{text-align:center;padding:65px 18px 30px;position:relative}
-.eyebrow{letter-spacing:5px;font-size:11px;color:#ffc1dc}
-h1{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(43px,9vw,76px);
-  margin:15px 0;
-  background:linear-gradient(90deg,#fff,#ffb5d3,#d9c4ff);
-  color:transparent;background-clip:text;
+
+header {
+  text-align: center;
+  padding: 65px 15px 30px;
+  position: relative;
+  z-index: 2;
 }
-.subtitle{color:#f1d8ec;font-size:14px}
-.heart{font-size:35px;animation:beat 1.5s infinite}
-@keyframes beat{50%{transform:scale(1.2)}}
-.panel{
-  max-width:650px;margin:20px auto;padding:25px 20px;
-  text-align:center;border:1px solid #ffffff2b;
-  border-radius:24px;background:#ffffff0d;
-  backdrop-filter:blur(12px);
-  box-shadow:0 15px 50px #0003;
+
+.eyebrow {
+  letter-spacing: 4px;
+  color: #ffc2df;
+  font-size: 11px;
 }
-.countdown{display:flex;justify-content:center;gap:12px;margin:20px 0}
-.time{
-  background:#ffffff15;border-radius:15px;
-  padding:13px 12px;min-width:65px;
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px,10vw,85px);
+  margin: 18px 0;
+  background: linear-gradient(90deg,#fff,#ffadd0,#d8c5ff);
+  color: transparent;
+  background-clip: text;
 }
-.time strong{display:block;font-size:27px;color:#ffb5d3}
-.time span{font-size:10px;letter-spacing:1px;color:#eacde7}
-.section-title{
-  font-family:'Playfair Display',serif;
-  text-align:center;font-size:30px;margin:45px 10px 10px;
+
+.heart {
+  font-size: 45px;
+  animation: beat 1.3s infinite;
 }
-.note{text-align:center;color:#e8cfe6;font-size:12px;padding:0 15px}
-.days{
-  max-width:780px;margin:25px auto;padding:0 17px;
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+
+.crown {
+  font-size: 35px;
+  animation: crownFloat 2s infinite;
 }
-.card{
-  border:1px solid #ffffff35;background:#ffffff10;
-  border-radius:20px;padding:20px 14px;
-  min-height:155px;text-align:center;
-  transition:.3s;position:relative;overflow:hidden;
+
+@keyframes beat {
+  50% {transform:scale(1.25)}
 }
-.card.open{background:linear-gradient(140deg,#ff78ad2b,#a68aff35);cursor:pointer}
-.card.open:hover{transform:translateY(-5px);border-color:#ffb5d3}
-.card.locked{opacity:.58}
-.card .emoji{font-size:32px}
-.card h3{font-family:'Playfair Display',serif;font-size:19px;margin:10px 0}
-.card p{font-size:11px;color:#e9d3e8}
-.status{font-size:10px;color:#ffc0dc;letter-spacing:1px}
-button{
-  border:0;border-radius:30px;padding:12px 22px;
-  background:linear-gradient(90deg,#ff78ad,#a68aff);
-  color:white;font-family:inherit;font-weight:600;
-  cursor:pointer;margin-top:12px;
+
+@keyframes crownFloat {
+  50% {transform:translateY(-10px) rotate(8deg)}
 }
-button:hover{filter:brightness(1.1)}
-#modal{
-  display:none;position:fixed;inset:0;z-index:10;
-  background:#100819eF;align-items:center;justify-content:center;
-  padding:20px;
+
+.subtitle {
+  font-size: 13px;
+  color: #f5dced;
+  line-height: 2;
 }
-.modal-content{
-  max-width:480px;width:100%;max-height:85vh;overflow:auto;
-  background:linear-gradient(145deg,#542b5d,#302044);
-  border:1px solid #ffffff40;border-radius:25px;
-  padding:30px 23px;text-align:center;
-  animation:pop .35s ease;
+
+.panel {
+  max-width: 680px;
+  margin: 25px auto;
+  padding: 28px 18px;
+  text-align: center;
+  border: 1px solid #ffffff40;
+  border-radius: 25px;
+  background: #ffffff12;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 50px #0004;
+  position: relative;
+  z-index: 2;
 }
-@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
-.modal-content h2{font-family:'Playfair Display',serif;color:#ffb5d3}
-.message{line-height:2;font-size:14px;color:#f7e7f3;white-space:pre-line}
-.close{background:#ffffff20}
-footer{text-align:center;padding:40px 15px;color:#e9c7e2;font-size:12px}
-footer span{color:#ff9ec7}
-.float{
- position:fixed;bottom:-30px;animation:floatUp linear forwards;
- pointer-events:none;z-index:0;opacity:.65;
+
+.panel h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ffb5d3;
+  font-size: 26px;
+  margin: 12px 0;
 }
-@keyframes floatUp{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
-#confetti{position:fixed;inset:0;pointer-events:none;z-index:20}
-@media(max-width:420px){
- .days{gap:9px;padding:0 10px}
- .card{padding:16px 8px}
- .countdown{gap:7px}
- .time{min-width:58px;padding:10px 7px}
+
+.panel p {
+  font-size: 13px;
+  line-height: 2;
+  color: #f4ddeb;
+}
+
+.birthday-icons {
+  font-size: 42px;
+  margin: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.time {
+  min-width: 68px;
+  padding: 13px 8px;
+  border-radius: 15px;
+  background: #ffffff18;
+  transition: .3s;
+}
+
+.time:hover {
+  transform: translateY(-7px);
+  background: #ff8ebc35;
+}
+
+.time strong {
+  display: block;
+  color: #ffb5d3;
+  font-size: 28px;
+}
+
+.time span {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 45px 10px 12px;
+  color: #ffcae2;
+  position: relative;
+  z-index: 2;
+}
+
+.note {
+  text-align: center;
+  color: #efd7e9;
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.days {
+  max-width: 850px;
+  margin: 28px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  border: 1px solid #ffffff40;
+  background: #ffffff12;
+  border-radius: 22px;
+  padding: 22px 12px;
+  min-height: 190px;
+  text-align: center;
+  transition: .35s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card.open {
+  cursor: pointer;
+}
+
+.card.open:hover {
+  transform: translateY(-8px);
+  background: #ff80b633;
+  box-shadow: 0 12px 30px #0004;
+}
+
+.card.locked {
+  opacity: .55;
+}
+
+.card .emoji {
+  font-size: 40px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% {transform:translateY(-8px)}
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 11px;
+  color: #f0d9ed;
+}
+
+.status {
+  font-size: 10px;
+  color: #ffc3dd;
+  margin-top: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 22px;
+  background: linear-gradient(90deg,#ff78ad,#a68aff);
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 13px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 5px 20px #ff78ad60;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: #100819ed;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  backdrop-filter: blur(9px);
+}
+
+.modal-content {
+  max-width: 480px;
+  width: 100%;
+  max-height: 85vh;
+  overflow: auto;
+  background: linear-gradient(145deg,#603263,#302044);
+  border: 1px solid #ffffff50;
+  border-radius: 25px;
+  padding: 28px 22px;
+  text-align: center;
+  animation: pop .4s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-content h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ffb5d3;
+  margin: 12px 0;
+}
+
+#modalEmoji {
+  font-size: 48px;
+}
+
+.message {
+  white-space: pre-line;
+  line-height: 2;
+  font-size: 13px;
+  color: #f7e7f3;
+}
+
+.close {
+  background: #ffffff25;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 15px;
+  color: #f0d3e9;
+  font-size: 12px;
+  line-height: 2;
+  position: relative;
+  z-index: 2;
+}
+
+.decorations {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.float-item {
+  position: absolute;
+  bottom: -60px;
+  animation: rise linear forwards;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-115vh) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+.balloon {
+  position: absolute;
+  bottom: -130px;
+  width: 43px;
+  height: 56px;
+  border-radius: 50%;
+  box-shadow: inset -7px -6px 9px #0002;
+  animation: balloonRise 15s linear forwards;
+}
+
+.balloon:after {
+  content: "";
+  position: absolute;
+  top: 56px;
+  left: 21px;
+  height: 85px;
+  border-left: 1px solid #ffffff90;
+}
+
+@keyframes balloonRise {
+  to {
+    transform: translateY(-125vh) rotate(15deg);
+  }
+}
+
+.music {
+  position: fixed;
+  bottom: 18px;
+  right: 15px;
+  z-index: 30;
+  background: linear-gradient(90deg,#ff78ad,#a68aff);
+  box-shadow: 0 5px 25px #0005;
+}
+
+#confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  pointer-events: none;
+}
+
+@media(max-width:420px) {
+  .days {
+    gap: 9px;
+    padding: 0 9px;
+  }
+
+  .card {
+    padding: 17px 7px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+  }
+
+  .time {
+    min-width: 58px;
+  }
+
+  .panel {
+    margin: 18px 12px;
+  }
 }
 </style>
 </head>
+
 <body>
+
+<div class="decorations" id="decorations"></div>
 <canvas id="confetti"></canvas>
 
 <header>
- <div class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</div>
- <div class="heart">💗</div>
- <h1>Dear Simran</h1>
- <p class="subtitle">Seven days. Seven surprises. One very special person.</p>
- <p class="subtitle">Because you deserve more than just one birthday wish. ✨</p>
+  <div class="eyebrow">✨ A LITTLE WORLD MADE JUST FOR YOU ✨</div>
+
+  <div class="heart">💗</div>
+  <div class="crown">👑</div>
+
+  <h1>Dear Simran</h1>
+
+  <p class="subtitle">
+    To my beautiful elder sister,<br>
+    my inspiration and my forever favourite person. ❤️
+  </p>
+
+  <p class="subtitle">
+    Seven days. Seven surprises. Endless love. 🎀
+  </p>
+
+  <button onclick="document.getElementById('diary').scrollIntoView({behavior:'smooth'})">
+    Discover Your Surprises 💌
+  </button>
 </header>
 
 <section class="panel">
- <div style="font-size:12px;letter-spacing:3px;color:#ffb5d3">
-   COUNTDOWN TO YOUR SPECIAL DAY
- </div>
- <h2 style="font-family:'Playfair Display';font-size:25px">
-   Your Birthday Is Coming! 🎂
- </h2>
- <div class="countdown">
-  <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
-  <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
-  <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
-  <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
- </div>
- <p style="font-size:12px;color:#edcce7">16 December 2026 • Your magical day ❤️</p>
+  <div class="birthday-icons">🎂 🎈 🎁</div>
+
+  <h2>Your Birthday Is Coming!</h2>
+
+  <p>COUNTDOWN TO 16 DECEMBER 2026</p>
+
+  <div class="countdown">
+    <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
+    <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
+    <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
+    <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
+  </div>
+
+  <p>Every second brings us closer to celebrating YOU! ❤️</p>
 </section>
 
-<h2 class="section-title">Your Secret Surprise Diary 💌</h2>
-<p class="note">A new little surprise unlocks every day. Can you wait? 🥹</p>
+<h2 class="section-title" id="diary">
+  💌 Your Secret Surprise Diary
+</h2>
+
+<p class="note">
+  A new little surprise every day. Made with love! 🥹
+</p>
 
 <div class="days" id="daysGrid"></div>
 
-<section class="panel" style="margin-top:40px">
- <div style="font-size:38px">🌷</div>
- <h2 style="font-family:'Playfair Display';color:#ffb5d3">
-   A little reminder...
- </h2>
- <p class="message">
-   You are loved more than words can explain.
-   Every day is a reason to celebrate you.
-   This countdown is just a small way of saying
-   how lucky we are to have you.
- </p>
- <p style="font-size:12px;color:#ffc1dc">Made with endless love, just for Simran ❤️</p>
+<section class="panel">
+  <div class="birthday-icons">👩‍❤️‍👩</div>
+
+  <h2>To My Dearest Elder Sister</h2>
+
+  <p>
+    Dear Simran,<br><br>
+
+    Having you as my elder sister is one of the greatest
+    gifts of my life.
+
+    Thank you for being my guide, my support,
+    my inspiration and someone I can always look up to.<br><br>
+
+    I hope life gives you every beautiful thing
+    your heart wishes for.
+
+    May you always smile, shine and achieve
+    everything you dream of.<br><br>
+
+    I am so lucky to call you my sister. ❤️
+  </p>
+</section>
+
+<section class="panel">
+  <div class="birthday-icons">🎁</div>
+
+  <h2>A Little Reminder...</h2>
+
+  <p>
+    If I could give you one thing in this world,
+    it would be the ability to see yourself through my eyes.
+
+    Then you would understand how special
+    and wonderful you truly are. ❤️
+  </p>
+
+  <button onclick="celebrate()">
+    Send Birthday Magic 🎉
+  </button>
 </section>
 
 <footer>
- Made with <span>♥</span> for the most amazing sister.<br>
- A birthday she will always remember. ✨
+  Made with ❤️ for the world's most amazing elder sister.<br>
+  Forever your biggest fan. 👑<br>
+  🎈 🎂 🎁 💗 🎉
 </footer>
 
+<button class="music" id="musicBtn" onclick="toggleMusic()">
+  🎵 Play Birthday Music
+</button>
+
+<audio id="birthdayMusic" loop preload="none">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_783b8b4f8d.mp3" type="audio/mpeg">
+</audio>
+
 <div id="modal" onclick="if(event.target===this)closeModal()">
- <div class="modal-content">
-  <div style="font-size:42px" id="modalEmoji">💌</div>
-  <h2 id="modalTitle"></h2>
-  <div class="message" id="modalMessage"></div>
-  <button class="close" onclick="closeModal()">Close with love ❤️</button>
- </div>
+  <div class="modal-content">
+    <div id="modalEmoji">💌</div>
+    <h2 id="modalTitle"></h2>
+    <div class="message" id="modalMessage"></div>
+    <button class="close" onclick="closeModal()">
+      Close with love ❤️
+    </button>
+  </div>
 </div>
 
 <script>
+// ==================================
+// SIMRAN'S BIRTHDAY WEBSITE
+// JAVASCRIPT
+// ==================================
+
+// Seven birthday surprises
+
 const surprises = [
- {
-  date:"10 December",
-  title:"A Secret Letter",
-  emoji:"💌",
-  description:"Your first little surprise",
-  message:`Dear Simran,
 
-This is the beginning of something special!
+{
+ date:"10 December",
+ title:"A Secret Letter",
+ emoji:"💌",
+ description:"A little letter from my heart",
+ message:`My Dearest Simran ❤️
 
-I wanted to make your birthday different this year. Not just one day of celebration, but a whole week filled with little reminders of how precious you are.
+Welcome to your very own birthday surprise week!
 
-You are not just my sister. You are a beautiful part of my life.
+I wanted to do something special for you this year.
+Not just one birthday wish, but seven days of little surprises.
 
-Get ready. There is so much more waiting for you!
+You are more than just my elder sister.
+You are someone I admire, someone I look up to and someone I am truly grateful for.
 
-With lots of love ❤️`
- },
- {
-  date:"11 December",
-  title:"10 Reasons You're Special",
-  emoji:"✨",
-  description:"Ten little reasons to smile",
-  message:`Simran, here are 10 reasons why you're amazing:
+Thank you for being YOU.
+
+There is so much love waiting for you!
+
+With endless love ❤️`
+},
+
+{
+ date:"11 December",
+ title:"10 Reasons You're Special",
+ emoji:"✨",
+ description:"Ten reasons why you're amazing",
+ message:`Dear Simran,
+
+Here are 10 reasons why you are absolutely wonderful:
 
 1. Your beautiful smile.
 2. Your caring heart.
-3. Your unique personality.
-4. The happiness you bring.
-5. Your strength.
-6. Your kindness.
-7. The way you make people feel special.
-8. Your beautiful soul.
+3. Your endless kindness.
+4. Your strength and courage.
+5. Your beautiful personality.
+6. The way you inspire me.
+7. Your loving nature.
+8. The happiness you bring.
 9. The memories we share.
 10. Simply because you're YOU!
 
-Never forget how special you are. 💗`
- },
- {
-  date:"12 December",
-  title:"Our Memory Lane",
-  emoji:"📸",
-  description:"A trip down memory lane",
-  message:`Some moments become memories.
+Never forget how special you are! 💗`
+},
+
+{
+ date:"12 December",
+ title:"Our Memory Lane",
+ emoji:"📸",
+ description:"Memories that live forever",
+ message:`Hey Didi! ❤️
+
+Some moments become memories.
 Some people become a permanent part of our hearts.
 
-And you, Simran, are a part of so many beautiful moments.
+And you are a part of so many beautiful moments in my life.
 
-Every laugh, every silly conversation, every little adventure deserves to be remembered.
+Every laugh, every silly conversation and every little adventure with you is priceless.
 
-One day, we'll look back at all these moments and smile even bigger.
+Thank you for making life more beautiful.
 
-Our memories are priceless. ❤️
+I hope we create a million more memories together!
 
-(Psst... add your favourite family photographs to this surprise!)`
- },
- {
-  date:"13 December",
-  title:"A Message From My Heart",
-  emoji:"💗",
-  description:"Something I don't say every day",
-  message:`Hey Simran,
+Love you, Didi! 🥹❤️`
+},
+
+{
+ date:"13 December",
+ title:"A Message From My Heart",
+ emoji:"💗",
+ description:"Something I don't say every day",
+ message:`Dear Elder Sister,
 
 Maybe I don't say it every day, but I am genuinely grateful to have you in my life.
 
+You have always been someone I can look up to.
+
 I hope life gives you every beautiful thing your heart wishes for.
 
-I hope you never doubt yourself, never stop dreaming and never settle for less than you deserve.
+Never doubt yourself.
+Never stop dreaming.
+Never settle for less than you deserve.
 
-Whenever life gets difficult, remember that you are never alone.
+You will always have someone cheering for you.
 
-I'll always be cheering for you.
+I LOVE YOU SO MUCH! ❤️`
+},
 
-Love you loads! 🥹❤️`
- },
- {
-  date:"14 December",
-  title:"A Thousand Wishes",
-  emoji:"🌷",
-  description:"A wish for your beautiful future",
-  message:`My birthday wishes for you, Simran:
+{
+ date:"14 December",
+ title:"A Thousand Wishes",
+ emoji:"🌷",
+ description:"Wishes for your beautiful future",
+ message:`My Birthday Wishes for You, Simran:
 
-May your smile never fade.
-May your dreams become reality.
-May happiness find you everywhere.
-May you always have the courage to chase your dreams.
-May you find love, peace and success.
-May every new chapter be more beautiful than the last.
+🌸 May your smile never fade.
+✨ May your dreams become reality.
+💗 May happiness find you everywhere.
+👑 May you always know your worth.
+🌈 May your life be full of beautiful surprises.
+🦋 May every new chapter be better than the last.
+🎀 May you always be surrounded by people who love you.
 
 You deserve the entire universe of happiness.
 
-Sending you a million hugs! 🌸`
- },
- {
-  date:"15 December",
-  title:"The Final Secret",
-  emoji:"🎁",
-  description:"One day until the big surprise!",
-  message:`SIMRAN!!! 😭❤️
+Sending you a million hugs! ❤️`
+},
 
-Tomorrow is YOUR DAY!
+{
+ date:"15 December",
+ title:"The Final Secret",
+ emoji:"🎁",
+ description:"One sleep until your birthday!",
+ message:`SIMRANNN!!! 😭❤️
 
-One more sleep until we celebrate the most wonderful sister.
+TOMORROW IS YOUR DAY!!!
 
-I hope you are ready for laughter, happiness, cake and lots of love.
+One more sleep until we celebrate the most wonderful sister!
 
-But before tomorrow arrives, remember one thing:
+I hope you're ready for laughter, happiness, cake and lots of love.
 
 You make ordinary days special just by being in them.
 
-This is your last little surprise before the big one.
+You are loved more than words can explain.
 
-See you tomorrow, birthday girl! 🎂`
- },
- {
-  date:"16 December",
-  title:"HAPPY BIRTHDAY SIMRAN!",
-  emoji:"🎂",
-  description:"Your grand birthday celebration!",
-  message:`HAPPIEST BIRTHDAY, SIMRAN!!! 🎉❤️
+Get ready, birthday queen!
+
+SEE YOU TOMORROW! 🎂👑`
+},
+
+{
+ date:"16 December",
+ title:"HAPPY BIRTHDAY SIMRAN!",
+ emoji:"🎂",
+ description:"Your grand birthday celebration!",
+ message:`HAPPIEST BIRTHDAY, MY DEAREST SIMRAN!!! 🎉❤️
 
 TODAY IS ALL ABOUT YOU!
+
+Happy Birthday to the most amazing elder sister!
 
 May this new year of your life bring endless happiness, beautiful surprises, unforgettable memories and dreams coming true.
 
 May you shine brighter than ever.
 May you laugh louder.
-May you love deeply.
 May you achieve everything you work for.
+May you always find reasons to smile.
 
-Thank you for being YOU.
+Thank you for being my sister, my inspiration and such a precious part of my life.
 
-No matter how old you grow, you'll always be someone incredibly special.
-
-Keep smiling, keep shining and keep being the wonderful person you are.
+No matter how old you grow, you will always be my wonderful Didi.
 
 I LOVE YOU SO MUCH!
 
 HAPPY BIRTHDAY ONCE AGAIN! 🥳🎂💗
 
-With all my love, forever and always.`
- }
+With all my love, forever and always. ❤️`
+}
+
 ];
 
-const start = new Date(2026,11,10);
-const birthday = new Date(2026,11,16);
 
-function todayStart(){
- const n=new Date();
- return new Date(n.getFullYear(),n.getMonth(),n.getDate());
+// ==================================
+// BIRTHDAY DATES
+// ==================================
+
+const start = new Date(2026, 11, 10);
+const birthday = new Date(2026, 11, 16);
+
+
+// ==================================
+// AUTOMATIC SURPRISE UNLOCKING
+// ==================================
+
+function todayStart() {
+
+ const n = new Date();
+
+ return new Date(
+   n.getFullYear(),
+   n.getMonth(),
+   n.getDate()
+ );
+
 }
 
-function daysUnlocked(){
- const diff=Math.floor((todayStart()-start)/86400000);
- return Math.max(0,Math.min(7,diff+1));
+function daysUnlocked() {
+
+ const diff = Math.floor(
+   (todayStart() - start) / 86400000
+ );
+
+ return Math.max(0, Math.min(7, diff + 1));
+
 }
 
-function render(){
- const count=daysUnlocked();
- const grid=document.getElementById("daysGrid");
- grid.innerHTML="";
 
- surprises.forEach((s,i)=>{
-  const unlocked=i<count;
-  const card=document.createElement("div");
-  card.className="card "+(unlocked?"open":"locked");
-  card.innerHTML=`
-   <div class="emoji">${unlocked?s.emoji:"🔒"}</div>
-   <h3>${unlocked?s.title:"Secret Surprise"}</h3>
-   <p>${unlocked?s.description:"A surprise is waiting for you..."}</p>
-   <div class="status">${unlocked?"✦ UNLOCKED ✦":"LOCKED UNTIL "+s.date.toUpperCase()}</div>
-   ${unlocked?'<button>Open Surprise 💗</button>':""}
-  `;
-  if(unlocked)card.addEventListener("click",()=>openSurprise(i));
-  grid.appendChild(card);
+// ==================================
+// DISPLAY SURPRISE CARDS
+// ==================================
+
+function render() {
+
+ const count = daysUnlocked();
+
+ const grid = document.getElementById("daysGrid");
+
+ grid.innerHTML = "";
+
+ surprises.forEach((s, i) => {
+
+   const unlocked = i < count;
+
+   const card = document.createElement("div");
+
+   card.className = "card " + (
+     unlocked ? "open" : "locked"
+   );
+
+   card.innerHTML = `
+
+     <div class="emoji">
+       ${unlocked ? s.emoji : "🔒"}
+     </div>
+
+     <h3>
+       ${unlocked ? s.title : "Secret Surprise"}
+     </h3>
+
+     <p>
+       ${unlocked ? s.description :
+       "Something beautiful is waiting..."}
+     </p>
+
+     <div class="status">
+       ${
+         unlocked
+         ? "✦ UNLOCKED ✦"
+         : "LOCKED UNTIL " + s.date.toUpperCase()
+       }
+     </div>
+
+     ${
+       unlocked
+       ? '<button type="button">Open Surprise 💗</button>'
+       : ""
+     }
+
+   `;
+
+   if (unlocked) {
+
+     card.addEventListener("click", () => {
+       openSurprise(i);
+     });
+
+   }
+
+   grid.appendChild(card);
+
  });
+
 }
 
-function openSurprise(i){
- const s=surprises[i];
- document.getElementById("modalEmoji").textContent=s.emoji;
- document.getElementById("modalTitle").textContent=s.title;
- document.getElementById("modalMessage").textContent=s.message;
- document.getElementById("modal").style.display="flex";
- if(i===6)celebrate();
-}
-function closeModal(){
- document.getElementById("modal").style.display="none";
-}
 
-function countdown(){
- const now=new Date();
- let diff=birthday-now;
- if(diff<0)diff=0;
- const d=Math.floor(diff/86400000);
- const h=Math.floor(diff%86400000/3600000);
- const m=Math.floor(diff%3600000/60000);
- const s=Math.floor(diff%60000/1000);
- document.getElementById("days").textContent=String(d).padStart(2,"0");
- document.getElementById("hours").textContent=String(h).padStart(2,"0");
- document.getElementById("minutes").textContent=String(m).padStart(2,"0");
- document.getElementById("seconds").textContent=String(s).padStart(2,"0");
-}
+// ==================================
+// OPEN SURPRISE
+// ==================================
 
-function floatingHearts(){
- const el=document.createElement("div");
- el.className="float";
- el.textContent=["💗","✨","💕","🌸","💖"][Math.floor(Math.random()*5)];
- el.style.left=Math.random()*100+"vw";
- el.style.fontSize=(14+Math.random()*22)+"px";
- el.style.animationDuration=(6+Math.random()*6)+"s";
- document.body.appendChild(el);
- setTimeout(()=>el.remove(),13000);
-}
+function openSurprise(i) {
 
-function celebrate(){
- const canvas=document.getElementById("confetti");
- const ctx=canvas.getContext("2d");
- canvas.width=innerWidth;
- canvas.height=innerHeight;
- const pieces=Array.from({length:160},()=>({
-  x:Math.random()*canvas.width,
-  y:-Math.random()*canvas.height,
-  size:4+Math.random()*7,
-  speed:2+Math.random()*5,
-  color:["#ff78ad","#ffd166","#bda7ff","#ffffff"][Math.floor(Math.random()*4)]
- }));
- let frames=0;
- function draw(){
-  ctx.clearRect(0,0,canvas.width,canvas.height);
-  pieces.forEach(p=>{
-   ctx.fillStyle=p.color;
-   ctx.fillRect(p.x,p.y,p.size,p.size*1.5);
-   p.y+=p.speed;p.x+=Math.sin(p.y/30);
-   if(p.y>canvas.height)p.y=-15;
-  });
-  frames++;
-  if(frames<240)requestAnimationFrame(draw);
-  else ctx.clearRect(0,0,canvas.width,canvas.height);
+ const s = surprises[i];
+
+ document.getElementById("modalEmoji").textContent =
+   s.emoji;
+
+ document.getElementById("modalTitle").textContent =
+   s.title;
+
+ document.getElementById("modalMessage").textContent =
+   s.message;
+
+ document.getElementById("modal").style.display =
+   "flex";
+
+ if (i === 6) {
+   celebrate();
  }
- draw();
+
 }
+
+
+// ==================================
+// CLOSE SURPRISE
+// ==================================
+
+function closeModal() {
+
+ document.getElementById("modal").style.display =
+   "none";
+
+}
+
+
+// ==================================
+// LIVE BIRTHDAY COUNTDOWN
+// ==================================
+
+function countdown() {
+
+ const now = new Date();
+
+ let diff = birthday - now;
+
+ if (diff < 0) diff = 0;
+
+ const d = Math.floor(diff / 86400000);
+
+ const h = Math.floor(
+   diff % 86400000 / 3600000
+ );
+
+ const m = Math.floor(
+   diff % 3600000 / 60000
+ );
+
+ const s = Math.floor(
+   diff % 60000 / 1000
+ );
+
+ document.getElementById("days").textContent =
+   String(d).padStart(2, "0");
+
+ document.getElementById("hours").textContent =
+   String(h).padStart(2, "0");
+
+ document.getElementById("minutes").textContent =
+   String(m).padStart(2, "0");
+
+ document.getElementById("seconds").textContent =
+   String(s).padStart(2, "0");
+
+}
+
+
+// ==================================
+// FLOATING HEARTS AND SPARKLES
+// ==================================
+
+const emojis = [
+ "💗",
+ "💕",
+ "💖",
+ "✨",
+ "🌸",
+ "🎀",
+ "🎁",
+ "🎂",
+ "⭐",
+ "🦋"
+];
+
+function floatingHearts() {
+
+ const el = document.createElement("div");
+
+ el.className = "float-item";
+
+ el.textContent = emojis[
+   Math.floor(Math.random() * emojis.length)
+ ];
+
+ el.style.left = Math.random() * 100 + "vw";
+
+ el.style.fontSize =
+   (17 + Math.random() * 25) + "px";
+
+ el.style.animationDuration =
+   (7 + Math.random() * 7) + "s";
+
+ document.getElementById("decorations").appendChild(el);
+
+ setTimeout(() => {
+   el.remove();
+ }, 15000);
+
+}
+
+
+// ==================================
+// FLOATING BALLOONS
+// ==================================
+
+function createBalloon() {
+
+ const balloon = document.createElement("div");
+
+ balloon.className = "balloon";
+
+ const colors = [
+   "#ff75ad",
+   "#a98aff",
+   "#ffca78",
+   "#ff8b8b",
+   "#80d9db",
+   "#ffb4d3"
+ ];
+
+ const color = colors[
+   Math.floor(Math.random() * colors.length)
+ ];
+
+ balloon.style.background = color;
+
+ balloon.style.left =
+   Math.random() * 95 + "vw";
+
+ balloon.style.animationDuration =
+   (12 + Math.random() * 8) + "s";
+
+ document.getElementById("decorations").appendChild(balloon);
+
+ setTimeout(() => {
+   balloon.remove();
+ }, 22000);
+
+}
+
+
+// ==================================
+// CONFETTI CELEBRATION
+// ==================================
+
+function celebrate() {
+
+ const canvas = document.getElementById("confetti");
+
+ const ctx = canvas.getContext("2d");
+
+ canvas.width = window.innerWidth;
+
+ canvas.height = window.innerHeight;
+
+ const colors = [
+   "#ff78ad",
+   "#ffd166",
+   "#bda7ff",
+   "#ffffff",
+   "#80e5d0"
+ ];
+
+ const pieces = Array.from(
+   { length: 220 },
+
+   () => ({
+
+     x: Math.random() * canvas.width,
+
+     y: -Math.random() * canvas.height,
+
+     size: 4 + Math.random() * 7,
+
+     speed: 2 + Math.random() * 5,
+
+     color: colors[
+       Math.floor(Math.random() * colors.length)
+     ]
+
+   })
+
+ );
+
+ let frames = 0;
+
+ function draw() {
+
+   ctx.clearRect(
+     0, 0,
+     canvas.width,
+     canvas.height
+   );
+
+   pieces.forEach(p => {
+
+     ctx.fillStyle = p.color;
+
+     ctx.fillRect(
+       p.x,
+       p.y,
+       p.size,
+       p.size * 1.5
+     );
+
+     p.y += p.speed;
+
+     p.x += Math.sin(p.y / 30) * 1.5;
+
+     if (p.y > canvas.height) {
+
+       p.y = -15;
+
+       p.x = Math.random() * canvas.width;
+
+     }
+
+   });
+
+   frames++;
+
+   if (frames < 300) {
+
+     requestAnimationFrame(draw);
+
+   } else {
+
+     ctx.clearRect(
+       0, 0,
+       canvas.width,
+       canvas.height
+     );
+
+   }
+
+ }
+
+ draw();
+
+}
+
+
+// ==================================
+// BIRTHDAY MUSIC
+// ==================================
+
+const music = document.getElementById("birthdayMusic");
+
+const musicBtn = document.getElementById("musicBtn");
+
+async function toggleMusic() {
+
+ if (music.paused) {
+
+   try {
+
+     await music.play();
+
+     musicBtn.textContent =
+       "🎵 Pause Birthday Music";
+
+   } catch (error) {
+
+     musicBtn.textContent =
+       "Music unavailable - try again";
+
+   }
+
+ } else {
+
+   music.pause();
+
+   musicBtn.textContent =
+     "🎵 Play Birthday Music";
+
+ }
+
+}
+
+
+// ==================================
+// CLOSE MODAL WITH ESCAPE KEY
+// ==================================
+
+document.addEventListener("keydown", e => {
+
+ if (e.key === "Escape") {
+   closeModal();
+ }
+
+});
+
+
+// ==================================
+// START EVERYTHING
+// ==================================
 
 render();
+
 countdown();
-setInterval(countdown,1000);
-setInterval(render,30000);
-setInterval(floatingHearts,1100);
+
+setInterval(countdown, 1000);
+
+setInterval(render, 30000);
+
+setInterval(floatingHearts, 900);
+
+setInterval(createBalloon, 2200);
+
+
+// Initial balloons
+
+for (let i = 0; i < 8; i++) {
+
+ setTimeout(createBalloon, i * 500);
+
+}
 </script>
+
 </body>
 </html>
